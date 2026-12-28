@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Patrick Deng</title><meta name="description" content="Wingtip aeroacoustics, velocity-gradient tensor analysis, source localization, modal analysis, dilatation, and airfoil icing.">
+<meta property="og:title" content="Research | Patrick Deng"><meta property="og:description" content="Wingtip aeroacoustics, velocity-gradient tensor analysis, source localization, modal analysis, dilatation, and airfoil icing.">
+<noscript><style>@media(max-width:730px){.nav{display:flex}.nav-toggle{display:none}}</style></noscript><meta name="theme-color" content="#18364c"><link rel="stylesheet" href="styles.css"><link rel="icon" href="assets/favicon.png" type="image/png">
+</head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">PD</span><span>Patrick Deng</span></a>
+<button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">Menu</button><nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="tutoring.html">Tutoring</a></nav>
+</div></header><main id="main"><section class="page-intro"><div class="wrap"><h1>Research</h1><p class="lead">Computational fluid dynamics, turbulence, and aeroacoustics — from high-fidelity simulations and experimental validation to numerical methods for understanding complex flow phenomena.</p><nav class="research-jump" aria-label="Research topics"><a href="#wingtip">Wingtip noise</a><a href="#icing">CD airfoil icing</a><a href="#vgt">Vortex dynamics</a><a href="#localization">Source localization</a><a href="#modal">Modal analysis</a><a href="#dilatation">Filtering &amp; dilatation</a></nav></div></section>
+<section class="section research-section"><div class="wrap">
+<article class="research-detail" id="wingtip">
+  <p class="label">Doctoral thesis · University of Toronto Institute for Aerospace Studies</p>
+  <h2>Computational aeroacoustics of wingtip noise</h2>
+  <p>Aircraft noise remains an environmental challenge, particularly during approach and landing when airframe noise becomes important. Finite-span lifting surfaces develop highly three-dimensional tip flows, where shear-layer roll-up, vortex formation, and vortex–surface interactions produce unsteady pressure fluctuations and acoustic radiation.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Wall-resolved large-eddy simulations (WR-LES) of a supercritical airfoil at 5° and 10° angle of attack and freestream velocities of 30 and 50 m/s. Aerodynamic predictions are compared against stereo-PIV measurements and surface-pressure data; far-field noise is evaluated using the Ffowcs Williams–Hawkings (FW–H) acoustic analogy.</p></div><div><h3>Key findings</h3><p>Increasing angle of attack strengthens tip-vortex formation and vortex–surface interactions, shifting the dominant noise contribution from the inboard trailing edge toward the tip region. Increased freestream velocity shifts the acoustic spectra toward higher frequencies while preserving the principal vortex topology.</p></div></div>
+  <div class="tags"><span class="tag">Wall-resolved LES</span><span class="tag">FW–H</span><span class="tag">Experimental validation</span><span class="tag">Airframe noise</span></div>
+  <div class="media-panel">
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Wingtip vortex and acoustic field" poster="assets/media/Wingtip/wingtip-isoq-poster.jpg" src="assets/media/Wingtip/wingtip-isoq-dilatation.mp4"></video>
+      <figcaption><strong>Wingtip vortex and acoustic field</strong><br>Q-criterion isosurfaces show the vortex wake. Instantaneous dilatation on intersecting planes shows the surrounding compressible disturbances.</figcaption>
+    </figure>
+  </div>
+  <div class="research-links"><a href="https://doi.org/10.2514/1.J063714">AIAA Journal (2024) ↗</a><a href="https://doi.org/10.1016/j.jsv.2025.119376">Journal of Sound and Vibration (2025) ↗</a><a href="https://doi.org/10.2514/6.2026-3573">Reynolds number effects (2026) ↗</a></div>
+</article>
+<article class="research-detail" id="icing">
+  <p class="label">Aircraft icing &amp; aeroacoustics</p>
+  <h2>Aerodynamic and acoustic response of iced controlled-diffusion (CD) airfoils</h2>
+  <p>Ice accretion modifies an airfoil's effective geometry and alters boundary-layer development, separation and turbulence. The resulting aerodynamic changes can substantially affect airfoil noise, even when the mean-flow aerodynamic penalties are relatively small.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Compare high-fidelity simulations of clean, rime-iced and glaze-iced controlled-diffusion airfoils. Examine mean surface pressure and skin friction, boundary-layer profiles, Reynolds stresses, wall-pressure spectra, filtered dilatation fields, and far-field FW–H predictions.</p></div><div><h3>Key findings</h3><p>The smoother rime-ice geometry alters pressure gradients and delays transition, shifting acoustic energy toward lower frequencies. The glaze-ice horn promotes early separation and shear-layer instability, intensifying broadband noise and high-frequency radiation. The analysis links the different noise signatures to changes in near-wall turbulence and leading-edge flow.</p></div></div>
+  <div class="tags"><span class="tag">Ice accretion</span><span class="tag">Boundary layers</span><span class="tag">Wall-pressure spectra</span><span class="tag">Acoustic radiation</span></div>
+  <div class="media-panel">
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Clean airfoil" src="assets/media/Icing/Clean/IsoQ_Dilatation_All.mp4"></video>
+      <figcaption><strong>Clean airfoil</strong><br>Q-criterion isosurfaces and instantaneous dilatation around the clean CD airfoil.</figcaption>
+    </figure>
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Rime ice" src="assets/media/Icing/Rime/IsoQ_Dilatation_All.mp4"></video>
+      <figcaption><strong>Rime ice</strong><br>Q-criterion isosurfaces and instantaneous dilatation around the rime-iced CD airfoil.</figcaption>
+    </figure>
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Glaze ice" src="assets/media/Icing/Glaze/IsoQ_Dilatation_All.mp4"></video>
+      <figcaption><strong>Glaze ice</strong><br>Q-criterion isosurfaces and instantaneous dilatation around the glaze-iced CD airfoil.</figcaption>
+    </figure>
+  </div>
+  <div class="research-links"><a href="https://doi.org/10.1016/j.jsv.2026.120268">Journal of Sound and Vibration (2026) ↗</a></div>
+</article>
+
+<article class="research-detail" id="vgt">
+  <p class="label">Turbulence &amp; vortex dynamics</p>
+  <h2>Velocity-gradient tensor analysis and vortex evolution</h2>
+  <p>Tip-vortex development is governed by the interaction of shear layers originating at the pressure- and suction-side corners of a finite-span airfoil. The resulting primary, secondary and tertiary vortices have distinct velocity distributions, trajectories and turbulence characteristics.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Identify and track vortex cores and use invariants of the velocity-gradient tensor to characterize local kinematics. Joint distributions in Q–R, strain-invariant and vorticity–strain spaces distinguish the effects of rotation, strain, vortex stretching, and compression. Compare full three-dimensional LES derivatives with reduced derivative tensors accessible through stereo-PIV.</p></div><div><h3>Key findings</h3><p>The primary vortex exhibits a wake-like velocity deficit, greater wandering and stronger strain exposure; the compact secondary vortex exhibits a jet-like velocity surplus and persists farther downstream. The analysis connects these differences to vortex evolution, interaction and decay, and clarifies limitations associated with missing streamwise derivatives in experimental measurements.</p></div></div>
+  <div class="tags"><span class="tag">Q–R invariants</span><span class="tag">Vortex core tracking</span><span class="tag">Strain–vorticity interactions</span><span class="tag">LES / PIV</span></div>
+  <div class="research-links"><a href="https://doi.org/10.1016/j.ijheatfluidflow.2026.110384">International Journal of Heat and Fluid Flow (2026) ↗</a><a href="https://github.com/pattydeng8760/Compute_Velocity_Gradient">VGT analysis toolkit ↗</a></div>
+</article>
+<article class="research-detail" id="localization">
+  <p class="label">Aeroacoustic source identification</p>
+  <h2>Numerical source localization from surface pressure</h2>
+  <p>Large surface-pressure fluctuations do not necessarily correspond to efficient acoustic radiation. This research investigates a surface-based, frequency-domain source-localization method that distinguishes the acoustically active contribution from predominantly hydrodynamic fluctuations.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Evaluate a frequency-domain surface integral to decompose the total pressure into hydrodynamic and acoustically active components. Analyse amplitude and phase distributions across the wing surface and compare far-field spectra and directivity with full-surface FW–H predictions. A C++ implementation using MPI and OpenMP accelerates the computation on large CFD datasets.</p></div><div><h3>Key findings</h3><p>At mid-frequencies, the active component highlights source regions near the tip corners and primary-vortex crossover. The phase distinguishes spanwise-coherent trailing-edge scattering from localized vortex-scale diffraction along the tip. This connects the radiating pressure field to the interacting flow structures and surface geometry.</p></div></div>
+  <div class="tags"><span class="tag">Surface pressure</span><span class="tag">Acoustic source localization</span><span class="tag">C++</span><span class="tag">MPI / OpenMP</span></div>
+  <div class="media-panel" data-media="localization"></div>
+  <div class="research-links"><a href="https://doi.org/10.2514/6.2026-3212">AIAA/CEAS Aeroacoustics (2026) ↗</a><a href="https://github.com/pattydeng8760/Compute_Surface_Pressure">Surface-pressure post-processing ↗</a></div>
+</article>
+<article class="research-detail" id="modal">
+  <p class="label">Data-driven flow analysis</p>
+  <h2>Dynamic mode decomposition and modal analysis</h2>
+  <p>Unsteady turbulent and acoustic fields contain structures that operate across a broad range of time and length scales. Modal decomposition provides a reduced-dimensional representation of these complex fields and helps isolate the spatial structures associated with particular frequencies.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Apply dynamic mode decomposition (DMD) to time-resolved CFD fields on streamwise and spanwise planes. Reconstruct selected modes at their characteristic frequencies to examine the evolution and spatial coherence of vortex, shear-layer, and acoustic disturbances. The general-purpose software toolkit also supports POD and SPOD.</p></div><div><h3>Application</h3><p>Near-field DMD highlights distinct structures associated with leading-edge impingement, trailing-edge scattering, wingtip-related radiation, and facility modes. Frequency-resolved visualization assists interpretation of spectral features that are difficult to distinguish in instantaneous snapshots.</p></div></div>
+  <div class="tags"><span class="tag">DMD</span><span class="tag">POD</span><span class="tag">SPOD</span><span class="tag">Reduced-order analysis</span></div>
+  <div class="media-panel">
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Wingtip DMD mode at 6,000 Hz" src="assets/media/Wingtip/DMD_Iso_A10U50_6000Hz_alt.mp4"></video>
+      <figcaption><strong>Wingtip DMD mode at 6,000 Hz</strong><br>Dynamic mode decomposition at α = 10° and U∞ = 50 m/s.</figcaption>
+    </figure>
+  </div>
+  <div class="research-links"><a href="https://github.com/pattydeng8760/Flow_Modal_Analysis">Modal analysis toolkit ↗</a></div>
+</article>
+<article class="research-detail" id="dilatation">
+  <p class="label">Near-field acoustics &amp; spectral processing</p>
+  <h2>Frequency filtering and dilatation fields</h2>
+  <p>Instantaneous dilatation fields (the divergence of velocity) reveal compressible disturbances surrounding an airfoil, including acoustic wave patterns. Broadband turbulent fluctuations can obscure individual radiation mechanisms, motivating frequency-selective analysis.</p>
+  <div class="research-methods"><div><h3>Methodology</h3><p>Apply temporal fast Fourier transforms to time-resolved LES cut-plane data, isolate frequency bands using spectral masking, and reconstruct the filtered field in time through the inverse FFT. The processing pipeline exports reconstructed fields for visualization and comparison with far-field acoustic spectra.</p></div><div><h3>Application</h3><p>Comparing frequency bands makes it possible to distinguish compact leading-edge disturbances, trailing-edge scattering and tip-vortex-related structures. The filtered fields complement wall-pressure and far-field analysis; dilatation is interpreted with the flow physics rather than treated as a purely acoustic quantity everywhere.</p></div></div>
+  <div class="tags"><span class="tag">FFT / inverse FFT</span><span class="tag">Band-pass filtering</span><span class="tag">Dilatation</span><span class="tag">Flow visualization</span></div>
+  <div class="media-panel">
+    <figure class="media-figure wide">
+      <video controls playsinline preload="none" aria-label="Wingtip flow in a streamwise plane" src="assets/media/Wingtip/IsoQ_Dilatation_Stream_330_610_crop.mp4"></video>
+      <figcaption><strong>Wingtip flow in a streamwise plane</strong><br>Q-criterion isosurfaces and dilatation in a streamwise view of the wingtip region.</figcaption>
+    </figure>
+  </div>
+  <div class="research-links"><a href="https://github.com/pattydeng8760/Spatial_Filtering">Frequency filtering toolkit ↗</a></div>
+</article>
+
+</div></section><section class="contact-band"><div class="wrap"><div><h2>Research publications</h2><p>Journal articles and conference publications associated with this research.</p></div><a class="button" href="publications.html">View publications</a></div></section></main>
+<footer class="footer"><div class="wrap"><div>© 2026 Patrick Deng</div><div class="footer-links"><a href="mailto:patrick.gc.deng@gmail.com">Email</a><a href="https://www.linkedin.com/in/patrick-gc-deng">LinkedIn</a><a href="https://github.com/pattydeng8760">GitHub</a><a href="assets/Patrick_Deng_Resume.pdf">Resume (PDF)</a></div></div></footer>
+<script src="media.js"></script><script src="script.js"></script></body></html>
