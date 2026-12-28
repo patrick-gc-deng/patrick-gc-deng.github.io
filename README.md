@@ -51,7 +51,7 @@ dilatation: [
 For videos, add a `captions` property pointing to a WebVTT file where spoken audio is present. Videos are not autoplayed. Missing media are displayed as clearly labeled draft placeholders while SHOW_MEDIA_PLACEHOLDERS is true; change it to false before publication if desired. Use compressed web-quality assets (not full-resolution simulation data); large videos may be better externally hosted and linked.
 
 ## Review before publishing
-- Confirm the public resume, public GitHub portrait, professional email, and tutoring email are suitable for public display.
+- Confirm the public resume, professional headshot, professional email, and tutoring email are suitable for public display.
 - Confirm tutoring rates and course availability: the current listing includes $45/hr (100/200-level) and $50/hr (300/400-level), but the site asks students to verify current rates.
 - Confirm the DOI for “Aerodynamic and aeroacoustic response of iced airfoils at moderate angle of attack”; the resume lists conflicting AIAA conference paper numbers (3146 versus DOI ending in 3416), so the DOI is omitted until reconciled.
 - Review research details and any images or videos for publication/IP restrictions, especially proprietary industry work.
@@ -68,7 +68,7 @@ For videos, add a `captions` property pointing to a WebVTT file where spoken aud
 ## Revision notes
 - The homepage is industry-first: your professional title and transferable engineering skills are emphasized, with publications on their own page.
 - The public LinkedIn profile was consulted for coursework and background; the complete Skills section requires sign-in. The skills list also uses your resume, prior experience, and repository documentation. Verify the software and tools list against your current LinkedIn profile.
-- The profile uses `assets/portrait-enhanced.png` (1254 × 1254 AI-assisted restoration of your 460 × 460 public headshot). The unmodified portrait is retained as `assets/portrait-original.jpg`. Review the restoration for likeness before publication; switch the portrait src to the original if preferred.
+- The profile uses `assets/Professional Corporate Headshot.png`.
 - The wingtip animation is a web-optimized copy of your supplied `IsoQ_Dilatation_Combo.mp4`. It is silent and retains the original visual content.
 - The source-localization charts are Figures 3 and 6 from your 2026 AIAA/CEAS paper, Source Localization of Airfoil Tip Noise From Surface Pressure (DOI: 10.2514/6.2026-3212). Captions and links identify the paper.
 - The three CD airfoil cases and the wingtip DMD visualization use MP4 copies of the AVI files in the same directories.

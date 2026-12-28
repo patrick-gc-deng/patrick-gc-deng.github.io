@@ -1,2 +1,6 @@
 .DS_Store
 *.avi
+
+/assets/portrait-enhanced.png
+/assets/portrait-original.jpg
+/assets/portrait.jpg
