@@ -56,3 +56,6 @@
 @media(min-width:731px){
   #icing .media-panel{width:80%;margin-inline:auto}
 }
+
+.cavity-plots{display:grid;grid-template-columns:3fr 5fr;gap:18px;align-items:center}
+@media(max-width:730px){.cavity-plots{grid-template-columns:1fr}}
