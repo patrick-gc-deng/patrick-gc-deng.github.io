@@ -8,13 +8,14 @@
 <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">Menu</button><nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html" aria-current="page">Projects</a><a href="experience.html">Experience</a><a href="tutoring.html">Tutoring</a></nav>
 </div></header><main id="main"><section class="page-intro"><div class="wrap"><h1>Projects</h1><p class="lead">Scientific computing tools developed for computational fluid dynamics, numerical methods, aeroacoustics, and large-scale simulation post-processing.</p></div></section><section class="section "><div class="wrap"><div class="section-heading"><div><h2>GitHub repositories</h2><p id="project-status" role="status" aria-live="polite">12 projects</p></div><a class="more" href="https://github.com/pattydeng8760">GitHub profile <span aria-hidden="true">↗</span></a></div><div class="filter-bar" aria-label="Filter projects"><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter-btn" type="button" data-filter="numerical" aria-pressed="false">Numerical methods</button><button class="filter-btn" type="button" data-filter="flow" aria-pressed="false">CFD post-processing</button><button class="filter-btn" type="button" data-filter="acoustic" aria-pressed="false">Aeroacoustics</button></div><div class="grid project-list"><article class="card project-card" data-category="numerical">
 <div class="repo-name">CFD_2D_FVM</div>
-<h3>General 2D FVM solver</h3>
-<p>I extended my lid-driven cavity solver into a general finite-volume solver for steady and transient two-dimensional incompressible flow. The extension let me apply the same conservation laws and pressure–velocity coupling methods to open channels and flow around objects.</p>
+<h3>FVM 2D Solver</h3>
+<p>I extended my lid-driven cavity code into a general solver for steady and transient incompressible flow. The solver uses the finite-volume method to conserve mass and balance momentum in each control volume.</p>
 <ul>
-  <li><strong>Numerical methods.</strong> SIMPLE and SIMPLEC couple pressure and velocity for steady flow. PISO handles transient flow.</li>
-  <li><strong>Parallel computing.</strong> The C++17 solver divides the mesh into blocks across MPI processes. The pressure solver supports Jacobi and multigrid preconditioning.</li>
-  <li><strong>Image preprocessing.</strong> A Python tool extracts an object’s silhouette from an image and imposes a no-slip boundary on its surface.</li>
-  <li><strong>Flow analysis.</strong> For a backward-facing step, the solver estimates where the separated flow reattaches by locating the reversal in near-wall velocity.</li>
+  <li><strong>Pressure–velocity coupling.</strong> SIMPLE and SIMPLEC solve steady flows. PISO corrects pressure and velocity within each transient time step.</li>
+  <li><strong>Multigrid pressure correction.</strong> Coarser grids help reduce pressure errors that vary slowly across the domain.</li>
+  <li><strong>MPI parallelization.</strong> The C++17 solver distributes blocks of the computational mesh across processes.</li>
+  <li><strong>Geometry preprocessing.</strong> An image-processing tool extracts an object’s silhouette and defines a no-slip surface for the flow simulation.</li>
+  <li><strong>Separated flow.</strong> In a backward-facing step case, the solver estimates the reattachment location from the sign change in near-wall velocity.</li>
 </ul>
 <figure>
   <a href="assets/media/CFD_Project/CFD_Meeko.png"><img src="assets/media/CFD_Project/CFD_Meeko.png" loading="lazy" width="2898" height="1011" alt="Streamlines and speed contours around a reclining cat"></a>
@@ -23,7 +24,7 @@
 <div class="tags"><span class="tag">FVM</span><span class="tag">CFD</span></div>
 <a class="more" href="https://github.com/pattydeng8760/CFD_2D_FVM">View repository <span aria-hidden="true">↗</span></a>
 </article>
-<article class="card project-card" data-category="numerical"><div class="repo-name">Lid_Driven_Cavity</div><h3>Lid-driven cavity solver</h3><p>I started with a square cavity driven by a moving lid to study how pressure and velocity couple in a finite-volume discretization. I compared the computed velocity profiles along both centerlines with the numerical benchmark of Ghia et al. (1982).</p>
+<article class="card project-card" data-category="numerical"><div class="repo-name">Lid_Driven_Cavity</div><h3>Lid-driven cavity solver</h3><p>I developed this Python finite-volume solver for MIE1210H to study how a moving lid drives recirculation in a square cavity. It supports SIMPLE and SIMPLEC pressure–velocity coupling, higher-order convection schemes and OpenMP parallelism.</p>
 <div class="cavity-plots">
 <figure><a href="assets/media/Cavity/streamlines.png"><img src="assets/media/Cavity/streamlines.png" alt="Streamlines in the lid-driven cavity" loading="lazy" width="1080" height="900"></a><figcaption>Lid-driven cavity streamlines</figcaption></figure>
 <figure><a href="assets/media/Cavity/centerlines.png"><img src="assets/media/Cavity/centerlines.png" alt="Horizontal and vertical centerline velocity profiles compared with Ghia et al." loading="lazy" width="2000" height="1000"></a>

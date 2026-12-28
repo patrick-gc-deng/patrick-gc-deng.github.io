@@ -73,7 +73,7 @@ if (typeof RESEARCH_MEDIA !== 'undefined') {
         const el = document.createElement(item.type === 'video' ? 'video' : 'img');
         el.src = item.src;
         if (item.type === 'video') {
-          el.controls = true; el.preload = 'metadata'; el.playsInline = true; el.setAttribute('aria-label', item.title || 'Research animation');
+          el.controls = true; el.muted = true; el.autoplay = true; el.loop = true; el.playsInline = true; el.setAttribute('aria-label', item.title || 'Research animation');
           if (item.poster) el.poster = item.poster;
           if (item.captions) {
             const track = document.createElement('track');

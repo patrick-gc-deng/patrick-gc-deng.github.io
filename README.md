@@ -48,7 +48,7 @@ dilatation: [
 ],
 ```
 
-For videos, add a `captions` property pointing to a WebVTT file where spoken audio is present. Videos are not autoplayed. Missing media are displayed as clearly labeled draft placeholders while SHOW_MEDIA_PLACEHOLDERS is true; change it to false before publication if desired. Use compressed web-quality assets (not full-resolution simulation data); large videos may be better externally hosted and linked.
+For videos, add a `captions` property pointing to a WebVTT file where spoken audio is present. Videos autoplay muted and loop inline. Missing media are displayed as clearly labeled draft placeholders while SHOW_MEDIA_PLACEHOLDERS is true; change it to false before publication if desired. Use compressed web-quality assets (not full-resolution simulation data); large videos may be better externally hosted and linked.
 
 ## Review before publishing
 - Confirm the public resume, professional headshot, professional email, and tutoring email are suitable for public display.
@@ -92,7 +92,7 @@ Change the words inside the tags to:
 Edit the source-localization figure captions in `media.js` and the six video captions in `research.html`.
 
 ### Add a research video
-Copy a video figure in `research.html` into the appropriate media panel. Update the MP4 path, accessible label, optional poster and caption. Keep preload="none" to defer large transfers until playback.
+Copy a video figure in `research.html` into the appropriate media panel. Update the MP4 path, accessible label, optional poster and caption. Keep the autoplay, muted, loop and playsinline attributes.
 
 ### Adjust the portrait
 The portrait keeps its native 1254 × 1254 px image but uses a maximum display width of 390px on desktop (290px on mobile), with `height:auto` to keep its proportions. Search `.portrait-frame` in `styles.css` to adjust display widths. The raw image file resolution should remain unchanged.
