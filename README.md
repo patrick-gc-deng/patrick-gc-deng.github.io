@@ -9,17 +9,17 @@ python3 -m http.server 8000
 Visit http://localhost:8000.
 
 ## Publish as a GitHub Pages user site
-1. Create a **public** repository named `pattydeng8760.github.io` in your GitHub account. Do not include a generated README; this folder already has one.
+1. Create a **public** repository named `patrick-gc-deng.github.io` in your GitHub account. Do not include a generated README; this folder already has one.
 2. Copy the contents of this folder (including the hidden `.nojekyll` file) to the root of the repository, or use the Git commands below from this directory:
 ```bash
 git init -b main
 git add .
 git commit -m "Add professional portfolio"
-git remote add origin https://github.com/pattydeng8760/pattydeng8760.github.io.git
+git remote add origin https://github.com/patrick-gc-deng/patrick-gc-deng.github.io.git
 git push -u origin main
 ```
 3. In the repository, open **Settings → Pages**. Select **Deploy from a branch**, `main`, and `/ (root)`. Save.
-4. When deployment completes, visit https://pattydeng8760.github.io/.
+4. When deployment completes, visit https://patrick-gc-deng.github.io/.
 
 GitHub documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 
@@ -62,7 +62,7 @@ For videos, add a `captions` property pointing to a WebVTT file where spoken aud
 
 ## Content sources
 - Patrick Deng's supplied resume
-- Public GitHub repositories: https://github.com/pattydeng8760
+- Public GitHub repositories: https://github.com/patrick-gc-deng
 - UASU Tutor Registry: https://www2.su.ualberta.ca/services/infolink/tutor/registry/tutor/967/
 
 ## Revision notes
