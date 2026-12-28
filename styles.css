@@ -3,9 +3,9 @@
 @media(max-width:900px){.wrap{width:calc(100% - 42px)}.nav{gap:16px}.nav a{font-size:.86rem}.hero{padding:52px 0}.hero-grid{gap:36px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:48px 0}.fact{padding:19px}.fact b{font-size:1.3rem}}
 @media(max-width:730px){.wrap{width:calc(100% - 34px)}.nav-wrap{min-height:65px;flex-wrap:wrap;gap:0}.nav-toggle{display:block}.nav{display:none;flex-basis:100%;padding:4px 0 12px;gap:0;flex-direction:column;align-items:stretch}.nav.is-open{display:flex}.nav a{border-bottom:0;border-left:3px solid transparent;padding:10px 12px;line-height:1.25;font-size:1rem}.nav a[aria-current="page"]{background:var(--pale);border-left-color:var(--bright)}.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding:40px 0}.hero h1{margin-bottom:14px}.portrait-frame{max-width:290px;margin:0}.quickfacts{grid-template-columns:1fr;margin-top:26px}.fact{border-right:0;border-bottom:1px solid var(--edge);padding:15px 18px}.fact:last-child{border-bottom:0}.grid,.grid.two{grid-template-columns:1fr}.section-heading{flex-direction:column;align-items:flex-start;gap:12px}.section{padding:37px 0}.page-intro{padding:38px 0 32px}.detail{grid-template-columns:1fr;gap:0}.publication{grid-template-columns:49px 1fr;gap:9px 12px}.pub-link{grid-column:2}.research-detail{padding:20px}.research-detail .media-panel{grid-template-columns:1fr}.contact-band .wrap{align-items:flex-start;flex-direction:column;gap:18px}.footer .wrap{flex-direction:column}.card{padding:20px}.rates{gap:10px}.rate{padding:15px}.actions{margin:21px 0 17px}.awards li{font-size:.92rem}.nav-toggle[aria-expanded="true"]{background:var(--pale)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{.site-header,.footer,.contact-band,.filter-bar,.button{display:none!important}body{background:white;color:black}.section{padding:18px 0}.wrap{width:100%}.card,.publication,.timeline-item{break-inside:avoid}}
 .project-card figure img{height:auto;object-fit:contain;background:#fff}
-.project-example{margin-top:24px}
-.media-figure video{display:block;min-height:160px}.project-card:has(figure){grid-row:span 2}
-@media(max-width:730px){.project-card:has(figure){grid-row:auto}}
+.grid.project-list{grid-template-columns:minmax(0,1fr)}
+.media-figure video{display:block;min-height:160px}
+
 
 /* Industry-first homepage and detailed research case studies. */
 .hero h1{font-size:clamp(2.65rem,5vw,4.65rem);margin-bottom:12px}

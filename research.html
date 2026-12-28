@@ -16,8 +16,8 @@
   <div class="tags"><span class="tag">Wall-resolved LES</span><span class="tag">FW–H</span><span class="tag">Experimental validation</span><span class="tag">Airframe noise</span></div>
   <div class="media-panel">
     <figure class="media-figure wide">
-      <video controls playsinline preload="none" aria-label="Wingtip vortex and acoustic field" poster="assets/media/Wingtip/wingtip-isoq-poster.jpg" src="assets/media/Wingtip/wingtip-isoq-dilatation.mp4"></video>
-      <figcaption><strong>Wingtip vortex and acoustic field</strong><br>Q-criterion isosurfaces show the vortex wake. Instantaneous dilatation on intersecting planes shows the surrounding compressible disturbances.</figcaption>
+      <video controls playsinline preload="none" aria-label="Wingtip flow in a streamwise plane" src="assets/media/Wingtip/IsoQ_Dilatation_Stream_330_610_crop.mp4"></video>
+      <figcaption><strong>Wingtip flow in a streamwise plane</strong><br>Q-criterion isosurfaces and dilatation in a streamwise view of the wingtip region.</figcaption>
     </figure>
   </div>
   <div class="research-links"><a href="https://doi.org/10.2514/1.J063714">AIAA Journal (2024) ↗</a><a href="https://doi.org/10.1016/j.jsv.2025.119376">Journal of Sound and Vibration (2025) ↗</a><a href="https://doi.org/10.2514/6.2026-3573">Reynolds number effects (2026) ↗</a></div>
@@ -82,12 +82,7 @@
   <p>Instantaneous dilatation fields (the divergence of velocity) reveal compressible disturbances surrounding an airfoil, including acoustic wave patterns. Broadband turbulent fluctuations can obscure individual radiation mechanisms, motivating frequency-selective analysis.</p>
   <div class="research-methods"><div><h3>Methodology</h3><p>Apply temporal fast Fourier transforms to time-resolved LES cut-plane data, isolate frequency bands using spectral masking, and reconstruct the filtered field in time through the inverse FFT. The processing pipeline exports reconstructed fields for visualization and comparison with far-field acoustic spectra.</p></div><div><h3>Application</h3><p>Comparing frequency bands makes it possible to distinguish compact leading-edge disturbances, trailing-edge scattering and tip-vortex-related structures. The filtered fields complement wall-pressure and far-field analysis; dilatation is interpreted with the flow physics rather than treated as a purely acoustic quantity everywhere.</p></div></div>
   <div class="tags"><span class="tag">FFT / inverse FFT</span><span class="tag">Band-pass filtering</span><span class="tag">Dilatation</span><span class="tag">Flow visualization</span></div>
-  <div class="media-panel">
-    <figure class="media-figure wide">
-      <video controls playsinline preload="none" aria-label="Wingtip flow in a streamwise plane" src="assets/media/Wingtip/IsoQ_Dilatation_Stream_330_610_crop.mp4"></video>
-      <figcaption><strong>Wingtip flow in a streamwise plane</strong><br>Q-criterion isosurfaces and dilatation in a streamwise view of the wingtip region.</figcaption>
-    </figure>
-  </div>
+
   <div class="research-links"><a href="https://github.com/pattydeng8760/Spatial_Filtering">Frequency filtering toolkit ↗</a></div>
 </article>
 
