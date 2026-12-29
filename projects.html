@@ -24,13 +24,90 @@
 <div class="tags"><span class="tag">FVM</span><span class="tag">CFD</span></div>
 <a class="more" href="https://github.com/patrick-gc-deng/CFD_2D_FVM">View repository <span aria-hidden="true">↗</span></a>
 </article>
-<article class="card project-card" data-category="numerical"><div class="repo-name">Lid_Driven_Cavity</div><h3>Lid-driven cavity solver</h3><p>I developed this Python finite-volume solver for MIE1210H to study how a moving lid drives recirculation in a square cavity. It supports SIMPLE and SIMPLEC pressure–velocity coupling, higher-order convection schemes and OpenMP parallelism.</p>
+<article class="card project-card" data-category="numerical"><div class="repo-name">Lid_Driven_Cavity</div><h3>Lid-driven cavity solver</h3>
+<p>I developed this Python finite-volume solver for MIE1210H to study how a moving lid drives recirculation in a square cavity.</p>
+<ul>
+  <li><strong>Pressure–velocity coupling.</strong> SIMPLE and SIMPLEC solve steady cases, while PISO advances transient flows.</li>
+  <li><strong>Convection schemes.</strong> Users can compare upwind, central, MUSCL and QUICK discretizations on the same mesh.</li>
+  <li><strong>Benchmark comparison.</strong> Centreline velocity profiles show how closely the solution matches Ghia et al. (1982).</li>
+</ul>
+
 <div class="cavity-plots">
 <figure><a href="assets/media/Cavity/streamlines.png"><img src="assets/media/Cavity/streamlines.png" alt="Streamlines in the lid-driven cavity" loading="lazy" width="1080" height="900"></a><figcaption>Lid-driven cavity streamlines</figcaption></figure>
 <figure><a href="assets/media/Cavity/centerlines.png"><img src="assets/media/Cavity/centerlines.png" alt="Horizontal and vertical centerline velocity profiles compared with Ghia et al." loading="lazy" width="2000" height="1000"></a>
 <figcaption>Steady SIMPLE solution on a 128 × 128 grid at Re = 1,000. Circles show the reference values from Ghia et al. (1982).</figcaption></figure>
 </div><div class="tags"><span class="tag">Python</span><span class="tag">FVM</span><span class="tag">CFD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Lid_Driven_Cavity">View repository <span aria-hidden="true">↗</span></a></article>
-<article class="card project-card" data-category="acoustic"><div class="repo-name">Amiet_TE_Model</div><h3>Amiet trailing-edge noise model</h3><p>Implements Amiet’s trailing-edge noise model and leading-edge/trailing-edge coherent-scattering correction for spectra and directivity.</p><div class="tags"><span class="tag">Python</span><span class="tag">Acoustics</span><span class="tag">Wall pressure</span></div><a class="more" href="https://github.com/patrick-gc-deng/Amiet_TE_Model">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="acoustic flow"><div class="repo-name">Compute_Surface_Pressure</div><h3>Surface-pressure analysis</h3><p>Extracts and processes unsteady FW–H surface pressure, PSD, cross-spectral density, and coherence for aeroacoustic source analysis.</p><div class="tags"><span class="tag">Python</span><span class="tag">HDF5</span><span class="tag">Spectral analysis</span></div><a class="more" href="https://github.com/patrick-gc-deng/Compute_Surface_Pressure">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Flow_Modal_Analysis</div><h3>Flow modal analysis</h3><p>Modular POD, SPOD, and DMD methods for time-resolved CFD and experimental flow data.</p><div class="tags"><span class="tag">Python</span><span class="tag">POD</span><span class="tag">SPOD</span><span class="tag">DMD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Flow_Modal_Analysis">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Compute_Velocity_Gradient</div><h3>Velocity-gradient tensor analysis</h3><p>Vortex detection and extraction of Q–R invariants from LES and PIV data, with local invariant visualization.</p><div class="tags"><span class="tag">Python</span><span class="tag">VGT</span><span class="tag">LES / PIV</span></div><a class="more" href="https://github.com/patrick-gc-deng/Compute_Velocity_Gradient">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow acoustic"><div class="repo-name">Spatial_Filtering</div><h3>Frequency filtering of CFD fields</h3><p>FFT-based frequency-band filtering and reconstruction of time-resolved CFD fields, including dilatation.</p><div class="tags"><span class="tag">Python</span><span class="tag">FFT</span><span class="tag">Signal processing</span></div><a class="more" href="https://github.com/patrick-gc-deng/Spatial_Filtering">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Boundary_Layer</div><h3>Boundary-layer extraction</h3><p>Extracts airfoil boundary-layer profiles, integral parameters, and wall-pressure spectra from AVBP simulation data.</p><div class="tags"><span class="tag">Python</span><span class="tag">Boundary layers</span><span class="tag">AVBP</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Boundary_Layer">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Cutplane</div><h3>Cutplane extractor</h3><p>Extracts planes and clipped regions from CFD solution files, and optionally calculates velocity gradients.</p><div class="tags"><span class="tag">Python</span><span class="tag">ANTARES</span><span class="tag">CFD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Cutplane">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Average</div><h3>Mean-field extraction</h3><p>Processes instantaneous CFD solution fields into averaged quantities for downstream flow analysis.</p><div class="tags"><span class="tag">Python</span><span class="tag">CFD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Average">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow acoustic"><div class="repo-name">Extract_Probes</div><h3>Probe signal extraction</h3><p>Extracts probe time series, computes spectral content, and exports processed signals in HDF5 format.</p><div class="tags"><span class="tag">Python</span><span class="tag">HDF5</span><span class="tag">Spectra</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Probes">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="numerical"><div class="repo-name">PHY1610</div><h3>High-performance computing exercises</h3><p>C++ scientific computing project modelling the motion of a particle falling through a viscous fluid and estimating its friction rate.</p><div class="tags"><span class="tag">C++</span><span class="tag">Numerical methods</span></div><a class="more" href="https://github.com/patrick-gc-deng/PHY1610">View repository <span aria-hidden="true">↗</span></a></article></div>
+<article class="card project-card" data-category="acoustic"><div class="repo-name">Amiet_TE_Model</div><h3>Amiet trailing-edge noise model</h3>
+<p>This model predicts how turbulent pressure fluctuations along an airfoil scatter into sound at the trailing edge.</p>
+<ul>
+  <li><strong>Flow inputs.</strong> The model uses boundary-layer properties and wall-pressure spectra to predict radiated noise.</li>
+  <li><strong>Edge scattering.</strong> The Roger and Moreau correction accounts for coherent scattering between the leading and trailing edges.</li>
+  <li><strong>Directivity.</strong> A ring of observers samples the predicted sound spectrum at different angles.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Acoustics</span><span class="tag">Wall pressure</span></div><a class="more" href="https://github.com/patrick-gc-deng/Amiet_TE_Model">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="acoustic flow"><div class="repo-name">Compute_Surface_Pressure</div><h3>Surface-pressure analysis</h3>
+<p>This toolkit helps locate aerodynamic noise sources on wings and airfoils using AVBP Ffowcs Williams–Hawkings (FW–H) surface data.</p>
+<ul>
+  <li><strong>Surface selection.</strong> Users can isolate a patch of the mesh for local analysis.</li>
+  <li><strong>Pressure histories.</strong> The extractor assembles pressure samples at each surface node into HDF5 time series.</li>
+  <li><strong>Spectral analysis.</strong> Power spectral density identifies frequencies with strong pressure fluctuations. Cross-spectra and coherence show how those fluctuations relate across locations.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">HDF5</span><span class="tag">Spectral analysis</span></div><a class="more" href="https://github.com/patrick-gc-deng/Compute_Surface_Pressure">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Flow_Modal_Analysis</div><h3>Flow modal analysis</h3>
+<p>This toolkit extracts coherent structures from time-resolved velocity, pressure or vorticity fields measured in experiments or computed in simulations.</p>
+<ul>
+  <li><strong>Proper orthogonal decomposition (POD).</strong> Ranks spatial modes by their contribution to the variance of the field.</li>
+  <li><strong>Spectral POD (SPOD).</strong> Identifies the dominant spatial structures at each frequency.</li>
+  <li><strong>Dynamic mode decomposition (DMD).</strong> Associates each mode with an oscillation frequency and a growth or decay rate.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">POD</span><span class="tag">SPOD</span><span class="tag">DMD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Flow_Modal_Analysis">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Compute_Velocity_Gradient</div><h3>Velocity-gradient tensor analysis</h3>
+<p>This workflow characterizes vortex structure on cutplanes and compares what LES and stereo-PIV can resolve.</p>
+<ul>
+  <li><strong>Tensor assembly.</strong> The code combines nine velocity derivatives exported by the CFD solver into the full three-dimensional tensor.</li>
+  <li><strong>Flow topology.</strong> The Q and R invariants classify local flow patterns and reveal where rotation or strain dominates.</li>
+  <li><strong>Measurement comparison.</strong> Applying the stereo-PIV approximation to LES data shows how missing out-of-plane gradients affect the analysis.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">VGT</span><span class="tag">LES / PIV</span></div><a class="more" href="https://github.com/patrick-gc-deng/Compute_Velocity_Gradient">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow acoustic"><div class="repo-name">Spatial_Filtering</div><h3>Frequency filtering of CFD fields</h3>
+<p>This tool isolates fluctuations in a chosen frequency band so their spatial patterns can be visualized across a CFD cutplane.</p>
+<ul>
+  <li><strong>Cutplane extraction.</strong> Antares extracts the plane from an AVBP mesh and the workflow loads matching HDF5 snapshots.</li>
+  <li><strong>Bandpass filtering.</strong> A fast Fourier transform separates the time signal at each point into frequency components.</li>
+  <li><strong>Field reconstruction.</strong> An inverse transform recovers the time evolution of the selected band for fields such as dilatation.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">FFT</span><span class="tag">Signal processing</span></div><a class="more" href="https://github.com/patrick-gc-deng/Spatial_Filtering">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Boundary_Layer</div><h3>Boundary-layer extraction</h3>
+<p>This workflow prepares AVBP boundary-layer data and wall-pressure spectra for neural-network predictions.</p>
+<ul>
+  <li><strong>Velocity profiles.</strong> The extractor assembles velocity profiles from probe samples at increasing distances from the wall.</li>
+  <li><strong>Integral parameters.</strong> The profiles provide measures of boundary-layer thickness and momentum loss.</li>
+  <li><strong>Spectral output.</strong> The tool exports wall-pressure spectra and probe coordinates alongside the boundary-layer parameters.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Boundary layers</span><span class="tag">AVBP</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Boundary_Layer">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Cutplane</div><h3>Cutplane extractor</h3>
+<p>This Python package uses Antares to isolate regions of a CFD solution for further analysis.</p>
+<ul>
+  <li><strong>Cut location.</strong> Named locations let users repeat a cut at midspan, near the wing tip or at a PIV measurement plane.</li>
+  <li><strong>Geometry.</strong> Planar and cylindrical cuts sample surfaces, while clipping retains a region of the flow.</li>
+  <li><strong>Derived fields.</strong> The extractor can calculate velocity gradients and export them with the sampled solution.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">ANTARES</span><span class="tag">CFD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Cutplane">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow"><div class="repo-name">Extract_Average</div><h3>Mean-field extraction</h3>
+<p>This project computes mean flow fields and turbulence statistics from instantaneous CFD snapshots.</p>
+<ul>
+  <li><strong>Running averages.</strong> Welford’s algorithm updates the statistics as each snapshot is read.</li>
+  <li><strong>Fluctuation levels.</strong> Root-mean-square pressure and velocity fluctuations quantify local variability.</li>
+  <li><strong>Turbulent kinetic energy.</strong> The script combines the variances of all three velocity components to map turbulent kinetic energy.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">CFD</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Average">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="flow acoustic"><div class="repo-name">Extract_Probes</div><h3>Probe signal extraction</h3>
+<p>This tool converts CFD probe recordings into frequency spectra for comparison across measurement locations.</p>
+<ul>
+  <li><strong>Probe selection.</strong> The script groups records by location and extracts the corresponding time series.</li>
+  <li><strong>Spectral estimation.</strong> Welch’s method uses a Hann window and a user-selected frequency resolution to estimate power spectral density.</li>
+  <li><strong>Data export.</strong> HDF5 files store frequencies and spectral values for plotting and further analysis.</li>
+</ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">HDF5</span><span class="tag">Spectra</span></div><a class="more" href="https://github.com/patrick-gc-deng/Extract_Probes">View repository <span aria-hidden="true">↗</span></a></article><article class="card project-card" data-category="numerical"><div class="repo-name">PHY1610</div><h3>High-performance computing exercises</h3>
+<p>I developed these C++ simulations for the University of Toronto’s graduate course in high-performance scientific computing.</p>
+<ul>
+  <li><strong>Particle motion.</strong> A falling-particle simulation models motion through a viscous fluid.</li>
+  <li><strong>Numerical methods.</strong> Finite differences and Fourier methods solve the one-dimensional Fisher–KPP reaction–diffusion equation.</li>
+  <li><strong>Parallel computing.</strong> Monte Carlo exercises use OpenMP and MPI. A three-dimensional Fisher–KPP solver combines both approaches.</li>
+</ul>
+<div class="tags"><span class="tag">C++</span><span class="tag">Numerical methods</span></div><a class="more" href="https://github.com/patrick-gc-deng/PHY1610">View repository <span aria-hidden="true">↗</span></a></article></div>
 
 </div></section></main>
 <footer class="footer"><div class="wrap"><div>© 2026 Patrick Deng</div><div class="footer-links"><a href="mailto:patrick.gc.deng@gmail.com">Email</a><a href="https://www.linkedin.com/in/patrick-gc-deng">LinkedIn</a><a href="https://github.com/patrick-gc-deng">GitHub</a><a href="assets/Patrick_Deng_Resume.pdf">Resume (PDF)</a></div></div></footer>
